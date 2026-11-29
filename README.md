@@ -10,6 +10,7 @@ A lightweight desktop tool to inspect media files and automatically generate upl
 - **Customizable Templates:** Edit format layouts with live tag syntax highlighting.
 - **Integrated Image Hosting:** Automatic screenshot capture and sequential upload failover (supports ImgBB, Freeimage.host, and Imgur Client IDs).
 - **Clipboard Sync:** Automatic one-click generation and instant clipboard synchronization on file selection.
+- **Torrent Creator:** Automatic torrent meta creator that will make meta file while getting mediainfo.
 
 ---
 
