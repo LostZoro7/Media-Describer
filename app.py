@@ -5,7 +5,7 @@ Pick a site, open a media file, get that site's description.
 
 Every .py file inside the "scripts" folder is a site plugin. A plugin needs:
 
-    NAME = "My Site"                           # shown in the Site list (optional)
+    NAME = "Site Name"                           # shown in the Site list (optional)
     USES_IMAGE_HOST = True                     # optional; False if it never uploads images
     DEFAULT_TEMPLATE = "...{placeholders}..."  # optional; makes the format editable in the app
     PLACEHOLDERS = [("name", "what it is")]    # optional; lists the {placeholders} for the editor
