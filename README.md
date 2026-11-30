@@ -103,16 +103,6 @@ Put `ffmpeg.exe`, `ffprobe.exe` and `MediaInfo.exe` in a `lib` folder next to `a
 
 ### Build the exe
 
-Double-click **`build.bat`**. It installs the build tools, writes the version info and runs PyInstaller. When it finishes, your app is:
-
-```text
-dist\MediaDescriber.exe
-```
-
-That single file contains the code, the site scripts and the drag-and-drop library. Users only need to add the three tools to `lib`.
-
-The same thing by hand:
-
 ```bat
 python -m pip install --upgrade pyinstaller requests tkinterdnd2
 python make_version_info.py
