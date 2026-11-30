@@ -1,0 +1,6 @@
+# Needed to run from source (python app.py)
+requests
+tkinterdnd2
+
+# Only needed to build the exe (build.bat installs it for you)
+# pyinstaller

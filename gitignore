@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Build output
+build/
+dist/
+*.spec
+version_info.txt
+
+# Your own data - never publish these
+settings.json
+settings.json.bak
+lib/
+*.torrent
