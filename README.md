@@ -119,13 +119,6 @@ python -m PyInstaller --noconfirm --clean --onefile --windowed --icon NONE --nam
 | `--collect-all tkinterdnd2` | bundles the drag-and-drop native files |
 | `--add-data "scripts;scripts"` | puts the site scripts inside the exe |
 
-### Releasing a new version
-
-1. Open `version.py` and change `APP_VERSION` (for example `"1.2.0.0"`).
-2. Run `build.bat`.
-3. Check **Properties -> Details** on `dist\MediaDescriber.exe`.
-4. Tag the commit and upload the exe to GitHub **Releases**. Do not commit `dist\`.
-
 ### Project layout
 
 ```text
