@@ -111,7 +111,7 @@ _UPLOADERS = {
 }
 
 
-def upload(host, key, path, timeout=60):
+def upload(host, key, path, timeout=20):
     """Upload one image file and return its direct URL. Raises RuntimeError on failure."""
     if host not in HOSTS:
         raise RuntimeError(f"Unknown image host: {host}")
@@ -137,7 +137,7 @@ class UploadChain:
     of this chain's life (one chain is created per Generate run).
     """
 
-    def __init__(self, keys, timeout=60):
+    def __init__(self, keys, timeout=10):
         self.keys = {h: (keys.get(h) or "").strip() for h in PRIORITY}
         self.timeout = timeout
         self.failed = {}          # host id -> error text
