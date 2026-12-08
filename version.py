@@ -7,7 +7,7 @@ Properties -> Details tab (File version / Product version).
 """
 
 APP_NAME = "Media Describer"
-APP_VERSION = "0.1.4.1"            # <- change this for every update, e.g. "1.0.0.0"
+APP_VERSION = "0.1.4.2"            # <- change this for every update, e.g. "1.0.0.0"
 DESCRIPTION = "Media Describer"  # shown as "File description" in the exe's Properties
 COMPANY = ""                     # optional, shown in Properties -> Details
 COPYRIGHT = ""                   # optional, e.g. "Copyright (c) 2026 Your Name"
