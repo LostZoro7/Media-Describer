@@ -137,7 +137,7 @@ class UploadChain:
     of this chain's life (one chain is created per Generate run).
     """
 
-    def __init__(self, keys, timeout=10):
+    def __init__(self, keys, timeout=20):
         self.keys = {h: (keys.get(h) or "").strip() for h in PRIORITY}
         self.timeout = timeout
         self.failed = {}          # host id -> error text
